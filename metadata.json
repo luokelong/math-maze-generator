@@ -1,0 +1,8 @@
+{
+  "name": "Math Maze Generator",
+  "description": "Customize math rules, difficulty, hints, pages & themes in 100% vector printable US Letter and A4 PDF worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
